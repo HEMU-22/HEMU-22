@@ -1,12 +1,8 @@
 <p align="center">
-  <img src="./1.GIF" width="60%" alt="Intro animation" />
+  <img src="./from%20webtoonofficial%20itself%20%F0%9F%98%B9.jpg" width="40%" alt="Profile picture" />
 </p>
 
-<h2 align="center">Hi, I'm Nagireddy Hemanth Reddy 👋</h2>
-
-<table>
-  <tr>
-    <td width="60%" valign="middle">
+<h2 align="center">I am Nagireddy Hemanth Reddy 👋</h2>
 
 ## 💫 About Me
 
@@ -15,13 +11,6 @@
 💻 Learning Python, SQL, React, and Generative AI<br>
 📈 Currently building real-world projects like LifeSync AI<br>
 🌱 Always learning, exploring, and growing in the world of AI
-
-</td>
-    <td width="40%" align="center" valign="middle">
-      <img src="./from%20webtoonofficial%20itself%20%F0%9F%98%B9.jpg" width="100%" alt="Profile picture" />
-    </td>
-  </tr>
-</table>
 
 ## 🌐 Socials
 
@@ -92,10 +81,6 @@
 ### ✍️ Random Dev Quote
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-<p align="center">
-  <img src="./ichigo.GIF" width="100%" alt="Pixel animation" />
-</p>
 
 <hr/>
 

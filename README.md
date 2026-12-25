@@ -16,7 +16,7 @@
 📈 Currently building real-world projects like LifeSync AI<br>
 🌱 Always learning, exploring, and growing in the world of AI
 
-    </td>
+</td>
     <td width="40%" align="center" valign="middle">
       <img src="./profile.jpg" width="100%" alt="Profile picture" />
     </td>
